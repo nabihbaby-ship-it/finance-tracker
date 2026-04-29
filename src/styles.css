@@ -1,0 +1,116 @@
+
+
+body {
+
+    background-color: red
+}
+
+
+.leiste{
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-weight: 1000;
+    transition: all 0.3s ease;
+  
+}
+
+.containerr {
+
+    display: flex;
+   flex-direction: column;
+   align-items: center;
+    margin-top: 50px;
+    gap: 15px;
+}
+
+.gigi{
+    
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.riri{
+
+    display: flex;
+
+    justify-content: center;
+    margin-top: 100px;
+    font-weight:600
+}
+
+
+.fn{
+
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+    gap: 50px;
+    
+    height: 50vh;
+    
+
+    font-size: large;
+
+  
+}
+
+
+.side{
+
+    display: flex;
+
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+
+}
+
+
+.pro{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 05vh;
+}
+
+.oti{
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.leiste a:hover{
+
+    font-size: larger;
+}
+
+.aktie{
+
+    display: flex;
+    justify-content: flex-end;
+   margin-top: -700px;
+    margin-right: 10vh;
+    width: 100%;
+    gap: 20px;
+    position: fixed;
+   bottom: 800px;
+   right: 20px;
+}
+
+
+.buttons{
+    gap: 30px;
+}
+
+
+.akt{
+    position: fixed;
+    margin-left: 160vh;
+}
