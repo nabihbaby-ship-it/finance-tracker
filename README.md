@@ -1,16 +1,60 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Finance Tracker
 
-Currently, two official plugins are available:
+A personal finance tracking application that allows users to manage their accounts, track income and expenses, and monitor their overall financial activity in one place.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+The Finance Tracker helps users keep track of their money by providing a centralized dashboard to manage accounts, record transactions, and monitor their financial situation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Users can add multiple accounts, track incoming and outgoing transactions, and get a clear overview of their finances.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Account Management
+- Add new financial accounts
+- Manage existing accounts
+- View account balances
+- Track multiple accounts in one place
+
+### Transaction Management
+- Add income transactions
+- Add expense transactions
+- Delete transactions
+- Organize financial transactions
+- Track spending and income over time
+
+### Dashboard
+- Overview of total balance
+- Track total income
+- Track total expenses
+- Monitor financial activity
+- View transaction history
+
+## Tech Stack
+
+### Frontend
+- Add your frontend technologies here.
+
+### Backend
+- Add your backend technologies here.
+
+### Database
+- Add your database here.
+
+### Authentication
+- Add your authentication technologies here.
+
+## Screenshots
+
+Add screenshots of your application here.
+
+## Project Goals
+
+The goal of this project was to build a personal finance management tool that makes it easier to track income, expenses, and account balances.
+
+The project provided hands-on experience with full-stack development, database management, CRUD operations, and building data-driven dashboards.
+
+## Author
+
+Youssouf
